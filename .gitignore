@@ -1,0 +1,5 @@
+# Raw sequencing data
+rawdata/
+
+# Mac system files
+.DS_Store
